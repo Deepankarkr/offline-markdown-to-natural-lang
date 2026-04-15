@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Offline Markdown-to-Speech</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Offline Markdown-to-Speech</h1>
+
+      <section class="panel">
+        <div class="row">
+          <input id="fileInput" type="file" accept=".md,text/markdown" class="file" />
+        </div>
+
+        <div class="row">
+          <div class="label">Selected file:</div>
+          <div id="fileName" class="value">None</div>
+        </div>
+
+        <div class="row buttons">
+          <button id="playBtn" class="btn primary" disabled>Play</button>
+          <button id="pauseBtn" class="btn" disabled>Pause</button>
+          <button id="stopBtn" class="btn" disabled>Stop</button>
+          <button id="openLogsBtn" class="btn">Open Logs</button>
+        </div>
+
+        <div class="row status">
+          <div class="label">Status:</div>
+          <div id="statusText" class="value">Idle</div>
+        </div>
+
+        <div class="row status">
+          <div class="label">Progress:</div>
+          <div id="progressText" class="value">0 bytes</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
